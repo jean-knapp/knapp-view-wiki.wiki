@@ -17,6 +17,10 @@
 * **readonly**: If false, the property value can't be edited through the entity panel.
   * _Default_: false
 
+* **items**:
+
+* **dictionary**:
+
 # Specific properties
 
 * **heightReference**: If true, there will be a height reference setting in the input.
