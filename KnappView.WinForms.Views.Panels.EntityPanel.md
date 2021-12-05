@@ -1,3 +1,12 @@
+# Base properties
+
+* type
+* name
+* title
+* description
+* defaultValue
+* readonly
+
 # Control types
 
 ## flow
@@ -11,6 +20,10 @@ Example:
 ## weight
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.WeightEdit]]
+
+Example:
+
+`<Property type="weight" name="Fuel" title="Fuel" description="The fuel consumed in this segment." readonly="true"/>`
 
 ## speed
 
