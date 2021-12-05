@@ -213,7 +213,8 @@ Control: ComboBoxEdit
 
 Example:
 
-```<Property type="string" name="Affiliation" title="Affiliation" description="Affiliation">`
+```xml
+<Property type="string" name="Affiliation" title="Affiliation" description="Affiliation">`
 <Option value="P">Pending</Option>`
 <Option value="U">Unknown</Option>
 <Option value="A">Assumed Friend</Option>
