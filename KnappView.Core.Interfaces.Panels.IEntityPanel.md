@@ -12,6 +12,5 @@ SetControlVisibility can be used to hide or show controls in the entity panel, b
 Example:
 
 ```csharp
-IEntityPanel panel = GetEntityManager().panel.EntityPanels[typeof(Route)] as IEntityPanel
-panel.SetControlVisibility("SegmentMarkingsTimeInterval", true)
+GetEntityManager().GetEntityPanel(typeof(Route)).SetControlVisibility("SegmentMarkingsTimeInterval", true)
 ```
