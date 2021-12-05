@@ -255,11 +255,11 @@ Example:
 
 ```xml
 <Property type="string" name="Affiliation" title="Affiliation" description="Affiliation">`
-<Option value="P">Pending</Option>`
-<Option value="U">Unknown</Option>
-<Option value="A">Assumed Friend</Option>
-<Option value="F">Friend</Option>
-<Option value="N">Neutral</Option>
-<Option value="S">Suspect</Option>
-<Option value="H">Hostile</Option>
+  <Option value="P">Pending</Option>`
+  <Option value="U">Unknown</Option>
+  <Option value="A">Assumed Friend</Option>
+  <Option value="F">Friend</Option>
+  <Option value="N">Neutral</Option>
+  <Option value="S">Suspect</Option>
+  <Option value="H">Hostile</Option>
 </Property>```
