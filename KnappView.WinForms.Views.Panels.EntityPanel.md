@@ -43,7 +43,7 @@ Example:
 
 ## weight
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.WeightEdit]]
+Control: [[WeightEdit|KnappView.WinForms.Views.Inputs.WeightEdit]]
 
 Example:
 
@@ -51,7 +51,7 @@ Example:
 
 ## speed
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.SpeedEdit]]
+Control: [[SpeedEdit|KnappView.WinForms.Views.Inputs.SpeedEdit]]
 
 Example:
 
@@ -59,7 +59,7 @@ Example:
 
 ## model
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.ModelEdit]]
+Control: [[ModelEdit|KnappView.WinForms.Views.Inputs.ModelEdit]]
 
 Example:
 
@@ -69,7 +69,7 @@ accepts entityInterfaceProperty.Value.RelativeDir
 
 ## raster
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.RasterEdit]]
+Control: [[RasterEdit|KnappView.WinForms.Views.Inputs.RasterEdit]]
 
 Example:
 
@@ -79,7 +79,7 @@ accepts entityInterfaceProperty.Value.RelativeDir
 
 ## vector
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.VectorEdit]]
+Control: [[VectorEdit|KnappView.WinForms.Views.Inputs.VectorEdit]]
 
 Example:
 
@@ -89,7 +89,7 @@ accepts entityInterfaceProperty.Value.RelativeDir
 
 ## entity
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.EntityEdit]]
+Control: [[EntityEdit|KnappView.WinForms.Views.Inputs.EntityEdit]]
 
 Example:
 
@@ -97,7 +97,7 @@ Example:
 
 ## coordinate
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.CoordinateEdit]]
+Control: [[CoordinateEdit|KnappView.WinForms.Views.Inputs.CoordinateEdit]]
 
 Example:
 
@@ -105,19 +105,19 @@ Example:
 
 ## height
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeightEdit]]
+Control: [[HeightEdit|KnappView.WinForms.Views.Inputs.HeightEdit]]
 
 Example:
 
 `<Property type="height" name="MORA" title="MORA" description="The cruise height." defaultValue="0"/>`
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeightReferenceEdit]]
+Control: [[HeightReferenceEdit|KnappView.WinForms.Views.Inputs.HeightReferenceEdit]]
 
 accepts entityInterfaceProperty.Value.HeightReference
 
 ## distance
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.DistanceEdit]]
+Control: [[DistanceEdit|KnappView.WinForms.Views.Inputs.DistanceEdit]]
 
 Example:
 
@@ -125,7 +125,7 @@ Example:
 
 ## heading
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeadingEdit]]
+Control: [[HeadingEdit|KnappView.WinForms.Views.Inputs.HeadingEdit]]
 
 Example:
 
@@ -133,7 +133,7 @@ Example:
 
 ## stopwatch
 
-Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.StopwatchEdit]]
+Control: [[StopwatchEdit|KnappView.WinForms.Views.Inputs.StopwatchEdit]]
 
 Example:
 
