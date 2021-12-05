@@ -1,39 +1,29 @@
 # Base properties
 
 * type
- *  Default: string
+  *  **Default**: string
 * name
 * title
-
-Default: ""
+  * **Default**: ""
 * description
-
-Default: ""
+  * **Default**: ""
 * defaultValue
-
-Default: null
+  * **Default**: null
 * readonly
-
-Default: false
+  * **Default**: false
 
 # Specific properties
 
 * heightReference
-
-Default: true
-
-UsedBy: Height
+  * **Default**: true
+  * **Used by **: Height
 
 * relativeDir
-
-Default: ""
-
-Used By: Raster, Vector, Model
+  * **Default**: ""
+  * **Used by**: Raster, Vector, Model
 * format
-
-Default: ""
-
-Used By Datetime
+  * **Default**: ""
+  * **Used by**: Datetime
 
 # Control types
 
