@@ -51,11 +51,19 @@ accepts entityInterfaceProperty.Value.RelativeDir
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.RasterEdit]]
 
+Example:
+
+`<Property type="raster" name="ImagePath" title="Raster" description="The file path." defaultValue="Triangle"/>`
+
 accepts entityInterfaceProperty.Value.RelativeDir
 
 ## vector
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.VectorEdit]]
+
+Example:
+
+`<Property type="vector" name="ImagePath" title="Vector" description="The SVG file." defaultValue="Triangle"/>`
 
 accepts entityInterfaceProperty.Value.RelativeDir
 
@@ -70,6 +78,10 @@ Example:
 ## coordinate
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.CoordinateEdit]]
+
+Example:
+
+` <Property type="coordinate" name="Location" title="Location" description="The entity location, if it's physical."/>`
 
 ## height
 
@@ -86,6 +98,10 @@ accepts entityInterfaceProperty.Value.HeightReference
 ## distance
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.DistanceEdit]]
+
+Example:
+
+`<Property type="distance" name="TargetDistance" title="Distance" description="The distance to the target." readonly="true"/>`
 
 ## heading
 
@@ -107,6 +123,10 @@ Example:
 
 Control: ColorPickEdit
 
+Example:
+
+`<Property type="color" name="FillColor" title="Color" description="The model color."/>`
+
 ## integer
 
 Control: SpinEdit
@@ -126,6 +146,10 @@ Example:
 ## button
 
 Control: SimpleButton
+
+Example:
+
+`<Property type="button" name="FlyTo" title="Fly To" description="" action="FlyToButton_Click"/>`
 
 ## checkButton
 
