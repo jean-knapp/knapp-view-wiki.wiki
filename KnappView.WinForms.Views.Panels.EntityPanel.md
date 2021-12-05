@@ -1,30 +1,30 @@
 # Base properties
 
-* type
-  *  **Default**: string
-* name: the name of the entity property.
-* title: the label of the property in the entity panel.
-  * **Default**: ""
-* description: the text in the tooltip in the entity panel.
-  * **Default**: ""
-* defaultValue: LEGACY default value of entities.
-  * **Default**: null
-* readonly: If false, the property value can't be edited through the entity panel.
-  * **Default**: false
+* **type**
+  *  _Default_: string
+* **name**: the name of the entity property.
+* **title**: the label of the property in the entity panel.
+  * _Default_: ""
+* **description**: the text in the tooltip in the entity panel.
+  * _Default_: ""
+* **defaultValue**: LEGACY default value of entities.
+  * _Default_: null
+* **readonly**: If false, the property value can't be edited through the entity panel.
+  * _Default_: false
 
 # Specific properties
 
-* heightReference: If true, there will be a height reference setting in the input.
-  * **Default**: true
-  * **Used by **: Height
+* **heightReference**: If true, there will be a height reference setting in the input.
+  * _Default_: true
+  * _Used by_: Height
 
-* relativeDir: The root relative path of the asset picker.
-  * **Default**: ""
-  * **Used by**: Raster, Vector, Model
+* **relativeDir**: The root relative path of the asset picker.
+  * _Default_: ""
+  * _Used by_: Raster, Vector, Model
 
-* format: The date format.
-  * **Default**: ""
-  * **Used by**: Datetime
+* **format**: The date format.
+  * _Default_: ""
+  * _Used by_: Datetime
 
 # Control types
 
