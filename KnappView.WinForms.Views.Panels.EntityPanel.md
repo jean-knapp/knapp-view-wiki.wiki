@@ -7,6 +7,10 @@
 * defaultValue
 * readonly
 
+# Specific properties
+
+* heightReference
+
 # Control types
 
 ## flow
@@ -28,6 +32,10 @@ Example:
 ## speed
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.SpeedEdit]]
+
+Example:
+
+`<Property type="speed" name="ClimbSpeed" title="Speed" description="The aircraft climb speed in this segment." defaultValue="100"/>`
 
 ## model
 
@@ -51,6 +59,10 @@ accepts entityInterfaceProperty.Value.RelativeDir
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.EntityEdit]]
 
+Example:
+
+`<Property type="entity" name="NextWaypoint" title="Next Waypoint" description="The next waypoint."/>`
+
 ## coordinate
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.CoordinateEdit]]
@@ -58,6 +70,11 @@ Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.CoordinateEdit]]
 ## height
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeightEdit]]
+
+Example:
+
+`<Property type="height" name="MORA" title="MORA" description="The cruise height." defaultValue="0"/>`
+
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeightReferenceEdit]]
 
 accepts entityInterfaceProperty.Value.HeightReference
