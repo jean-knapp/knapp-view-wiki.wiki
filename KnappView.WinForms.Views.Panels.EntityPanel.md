@@ -5,6 +5,7 @@
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.FlowEdit]]
 
 Example:
+
 `<Property type="flow" name="ClimbFlow" title="Fuel flow" description="The aircraft climb fuel flow in this segment." defaultValue="100"/>`
 
 ## weight
