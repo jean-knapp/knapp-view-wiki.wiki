@@ -2,4 +2,4 @@
 
 ## Panels
 
-* [[KnappView.WinForms.Views.Panels.EntityPanel]]
+* [[KnappView.WinForms.Views.Panels.EntityPanel|EntityPanel]]
