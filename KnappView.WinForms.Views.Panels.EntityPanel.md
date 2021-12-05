@@ -2,13 +2,18 @@
 
 * **type**
   *  _Default_: string
+
 * **name**: the name of the entity property.
+
 * **title**: the label of the property in the entity panel.
   * _Default_: ""
+
 * **description**: the text in the tooltip in the entity panel.
   * _Default_: ""
+
 * **defaultValue**: LEGACY default value of entities.
   * _Default_: null
+
 * **readonly**: If false, the property value can't be edited through the entity panel.
   * _Default_: false
 
