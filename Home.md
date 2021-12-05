@@ -1,12 +1,16 @@
 Welcome to the knapp-view-wiki wiki!
 
-# Base
+# User
+
+# Developer
+
+## Base
 
 * [[KnappView.WinForms]]
 * [[KnappView.Droid]]
 * [[KnappView.Core]]
 
-# Addons
+## Addons
 
 * [[KnappView.Aircrafts]]
 * [[KnappView.AircraftVideos]]
