@@ -2,48 +2,90 @@
 
 ## flow
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.FlowEdit]]
+
 ## weight
+
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.WeightEdit]]
 
 ## speed
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.SpeedEdit]]
+
 ## model
+
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.ModelEdit]]
 
 accepts entityInterfaceProperty.Value.RelativeDir
 
 ## raster
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.RasterEdit]]
+
 accepts entityInterfaceProperty.Value.RelativeDir
 
 ## vector
+
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.VectorEdit]]
 
 accepts entityInterfaceProperty.Value.RelativeDir
 
 ## entity
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.EntityEdit]]
+
 ## coordinate
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.CoordinateEdit]]
+
 ## height
+
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeightEdit]]
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeightReferenceEdit]]
 
 accepts entityInterfaceProperty.Value.HeightReference
 
 ## distance
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.DistanceEdit]]
+
 ## heading
+
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeadingEdit]]
 
 ## stopwatch
 
+Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.StopwatchEdit]]
+
 ## color
+
+Control: ColorPickEdit
 
 ## integer
 
+Control: SpinEdit
+
 ## double
+
+Control: SpinEdit
 
 ## button
 
+Control: SimpleButton
+
 ## checkButton
+
+Control: CheckButton
 
 ## datetime
 
+Control: DateEdit
+
 ## boolean
 
+Control: ToggleSwitch
+
 ## string
+
+Control: TextEdit
+Control: ComboBoxEdit
