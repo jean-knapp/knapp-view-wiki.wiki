@@ -1,8 +1,7 @@
 # Base properties
 
 * type
-
-  *  Default: string
+ *  Default: string
 * name
 * title
 
