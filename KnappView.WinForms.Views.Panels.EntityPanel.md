@@ -41,6 +41,10 @@ Example:
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.ModelEdit]]
 
+Example:
+
+`<Property type="model" name="Model" title="Symbol" description="The waypoint symbol." defaultValue="Routes/Control"/>`
+
 accepts entityInterfaceProperty.Value.RelativeDir
 
 ## raster
@@ -87,9 +91,17 @@ Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.DistanceEdit]]
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.HeadingEdit]]
 
+Example:
+
+`<Property type="heading" name="Heading" title="Heading" description="The heading from the end of the turn to the next waypoint." readonly="true"/>`
+
 ## stopwatch
 
 Control: [[FlowEdit|KnappView.WinForms.Views.Inputs.StopwatchEdit]]
+
+Example:
+
+`<Property type="stopwatch" name="Time" title="Time" description="The time to fly this segment." readonly="true"/>`
 
 ## color
 
@@ -99,9 +111,17 @@ Control: ColorPickEdit
 
 Control: SpinEdit
 
+Example:
+
+`<Property type="integer" name="TurnInclination" title="Turn inclination" description="The aircraft turn inclination at the start of this segment, in degrees." defaultValue="100"/>`
+
 ## double
 
 Control: SpinEdit
+
+Example:
+
+`<Property type="double" name="SegmentMarkingsTimeInterval" title="SegmentMarkingsTimeInterval" description="" />`
 
 ## button
 
@@ -111,15 +131,32 @@ Control: SimpleButton
 
 Control: CheckButton
 
+Example:
+
+`<Property type="checkButton" name="AddLabel" title="Add Label" action="AddLabelCheck_CheckedChanged" description=""/>`
+
 ## datetime
 
 Control: DateEdit
+
+Example:
+
+`<Property type="datetime" name="DateTime" title="Date/Time" description="The date and time at this waypoint."/>`
 
 ## boolean
 
 Control: ToggleSwitch
 
+Example:
+
+`<Property type="boolean" name="ResetStopwatch" title="Reset Stopwatch" description="" />`
+
 ## string
 
 Control: TextEdit
+
+Example:
+
+`<Property type="string" name="SegmentMarkingsType" title="Segment Markings Type" description="" />`
+
 Control: ComboBoxEdit
